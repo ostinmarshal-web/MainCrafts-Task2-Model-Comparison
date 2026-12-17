@@ -2,7 +2,7 @@
 ## Feature Engineering, Model Optimization & Performance Comparison
 
 ### Project Overview
-This project focuses on feature engineering, data preprocessing, regression model implementation, hyperparameter tuning, and performance comparison using the California Housing Dataset.
+This project focuses on feature engineering, data preprocessing, regression model implementation, hyperparameter tuning and performance comparison using the California Housing Dataset.
 
 The objective is to evaluate different regression algorithms and identify the best-performing model using standard evaluation metrics.
 
@@ -59,13 +59,13 @@ GridSearchCV with 5-fold cross-validation was used to optimize the Decision Tree
 - min_samples_split: 2
 
 ### Project Files
-- `AI_ML_Task2_Model_Comparison.ipynb` – Complete implementation and analysis
-- `model_comparison.csv` – Model evaluation results
-- `optimized_decision_tree_model.pkl` – Saved optimized model
-- `MainCrafts_Task2_Project_Report.pdf` – Project report
-- `r2_score_comparison.png` – R² score comparison
-- `mae_rmse_comparison.png` – MAE and RMSE comparison
-- `linear_regression_actual_vs_predicted.png` – Actual vs predicted visualization
+- `AI_ML_Task2_Model_Comparison.ipynb` - Complete implementation and analysis
+- `model_comparison.csv` - Model evaluation results
+- `optimized_decision_tree_model.pkl` - Saved optimized model
+- `MainCrafts_Task2_Project_Report.pdf` - Project report
+- `r2_score_comparison.png` - R² score comparison
+- `mae_rmse_comparison.png` - MAE and RMSE comparison
+- `linear_regression_actual_vs_predicted.png` - Actual vs predicted visualization
 
 ### How to Run
 1. Clone this repository.
@@ -82,4 +82,4 @@ Hyperparameter tuning improved predictive performance and reduced overfitting co
 ---
 
 **Internship:** MainCrafts  
-**Task:** AI/ML – Task 2
+**Task:** AI/ML - Task 2
