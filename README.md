@@ -1,4 +1,4 @@
-# MainCrafts AI/ML Internship – Task 2
+# MainCrafts AI/ML Internship - Task 2
 ## Feature Engineering, Model Optimization & Performance Comparison
 
 ### Project Overview
